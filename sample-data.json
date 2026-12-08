@@ -40,6 +40,16 @@
     "remark": ""
   },
   {
+    "id": 11,
+    "grt": 21168,
+    "pier": "MAIN",
+    "pilot": 3200000,
+    "line": 900000,
+    "tug": 4500000,
+    "tugCount": 2,
+    "remark": ""
+  },
+  {
     "id": 1,
     "grt": 32311,
     "pier": "MAIN",
