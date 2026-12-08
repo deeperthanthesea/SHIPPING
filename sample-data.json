@@ -8,5 +8,15 @@
     "tug": 6600000,
     "tugCount": 2,
     "remark": ""
+  },
+  {
+    "id": 2,
+    "grt": 44000,
+    "pier": "MAIN",
+    "pilot": 7500000,
+    "line": 1600000,
+    "tug": 7500000,
+    "tugCount": 2,
+    "remark": ""
   }
 ]
